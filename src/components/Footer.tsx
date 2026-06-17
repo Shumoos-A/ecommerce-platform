@@ -12,7 +12,7 @@ const Footer: React.FC = () => {
             <div className="flex items-center space-x-3 mb-4">
              <div className="w-12 h-12 bg-gradient-to-br from-pink-400 via-purple-500 to-indigo-600 rounded-2xl flex items-center justify-center shadow-lg">
   <div className="w-10 h-10 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center">
-    <span className="text-white font-bold text-lg">H&S</span>
+    <span className="text-white font-bold text-lg">S</span>
   </div>
 </div>
 
@@ -55,7 +55,7 @@ const Footer: React.FC = () => {
             <Heart className="w-4 h-4 text-red-500 fill-current" />
             <span className="text-gray-600">by</span>
             <div className="font-semibold text-gray-800 flex flex-col">
-              <span>Huda Hussein</span>
+             
               <span>Shumoos Abdulrasul</span>
             </div>
           </div>
@@ -71,16 +71,7 @@ const Footer: React.FC = () => {
             >
               <Instagram className="w-4 h-4" />
             </motion.a>
-<motion.a
-              href="https://www.instagram.com/_ocyi"
-              target="_blank"
-              rel="noopener noreferrer"
-              whileHover={{ scale: 1.1 }}
-              whileTap={{ scale: 0.95 }}
-              className="p-3 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-xl hover:from-pink-600 hover:to-purple-700 transition-all duration-200 shadow-lg hover:shadow-xl"
-            >
-              <Instagram className="w-4 h-4" />
-            </motion.a>
+
 
             
 
